@@ -29,8 +29,8 @@ and notarized dmg with the physics inside — no ROS workspace, no GPU, no cloud
 
 &nbsp;&nbsp;&nbsp;&nbsp;`crates.io` · `Apache-2.0` · [docs](https://msannikov03.github.io/caliper/) · `cargo install caliper-cli` · `pip install caliper-robotics`
 
-**Ratchet** (private, with Ilya Mikhalchuk) — a self-improving agent harness for robots: an LLM planner and perception over a growing
-library of tested skills, with failures turned into new ones. Tested on the LIBERO-PRO and RoboDojo benchmarks; real SO-101 arms are next.
+**Ratchet** (private, with Ilya Mikhalchuk) — a robot agent harness: a vision-language model reads the scene and a library of 40+
+tested skills does the work. Tested on the LIBERO-PRO and RoboDojo benchmarks; real SO-101 arms are next.
 
 **[physprobe](https://github.com/msannikov03/physprobe)** — do frozen video models see hidden object physics? Linear probes on V-JEPA 2, DINOv2 and the
 Cosmos tokenizer over MuJoCo push clips. V-JEPA 2 recovers mass and friction almost perfectly; the Cosmos tokenizer does noticeably worse, especially on friction.
