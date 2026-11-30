@@ -29,8 +29,13 @@ and notarized dmg with the physics inside — no ROS workspace, no GPU, no cloud
 
 &nbsp;&nbsp;&nbsp;&nbsp;`crates.io` · `Apache-2.0` · [docs](https://msannikov03.github.io/caliper/) · `cargo install caliper-cli` · `pip install caliper-robotics`
 
-**Ratchet** (private, with Ilya Mikhalchuk) — a robot agent harness: a vision-language model reads the scene and a library of 40+
-tested skills does the work. Tested on the LIBERO-PRO and RoboDojo benchmarks; real SO-101 arms are next.
+**Ratchet** (private, in progress) — AI that runs robots and fixes its own skills. Give a robot a new task in one
+sentence and it does the task: no demonstrations, no training run, no engineer hand-coding it. Ratchet is the harness,
+the layer between a robot and a model. A fixed parser picks a skill for the instruction; a vision model finds the objects
+it mentions, and depth and camera calibration turn them into 3D goals; the skill moves the arm and checks after every
+action that it worked. The model is a replaceable part. The skills improve in a second loop: coding agents rewrite a skill
+from recorded failures, and a rewrite is kept only if it beats the current one on layouts it hasn't seen. Skills only
+move forward, hence the name. Working in simulation on the LIBERO-PRO and RoboDojo benchmarks; now being tested on real arms.
 
 **[physprobe](https://github.com/msannikov03/physprobe)** — do frozen video models see hidden object physics? Linear probes on V-JEPA 2, DINOv2 and the
 Cosmos tokenizer over MuJoCo push clips. V-JEPA 2 recovers mass and friction almost perfectly; the Cosmos tokenizer does noticeably worse, especially on friction.
@@ -46,7 +51,6 @@ Cosmos tokenizer over MuJoCo push clips. V-JEPA 2 recovers mass and friction alm
 Robot learning for contact-rich manipulation: world-action models, VLA policies, tactile-conditioned
 training, and getting the deploy path to behave like the training path.
 B.S. Mechanical Engineering, major in Robotics & Mechatronics, Virginia Tech, summa cum laude.
-Open to robot learning and robotics engineering roles.
 
 ---
 
