@@ -29,7 +29,7 @@ and notarized dmg with the physics inside — no ROS workspace, no GPU, no cloud
 
 &nbsp;&nbsp;&nbsp;&nbsp;`crates.io` · `Apache-2.0` · [docs](https://msannikov03.github.io/caliper/) · `cargo install caliper-cli` · `pip install caliper-robotics`
 
-**Ratchet** (private, in progress) — AI that runs robots and fixes its own skills. Give a robot a new task in one
+**[Ratchet](https://sannikov.club/ratchet/)** (private, in progress) — AI that runs robots and fixes its own skills. Give a robot a new task in one
 sentence and it does the task: no demonstrations, no training run, no engineer hand-coding it. Ratchet is the harness,
 the layer between a robot and a model. A fixed parser picks a skill for the instruction; a vision model finds the objects
 it mentions, and depth and camera calibration turn them into 3D goals; the skill moves the arm and checks after every
